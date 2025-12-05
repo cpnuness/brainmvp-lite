@@ -1,0 +1,17 @@
+name: brainmvp-lite
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - scipy
+  - matplotlib
+  - scikit-image
+  - nibabel
+  - pip:
+    - torch
+    - torchvision
+    - tqdm
+    - einops
